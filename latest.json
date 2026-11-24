@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.24.3",
-  "published": "2026-11-20T10:48:13Z",
-  "notes": "# Aion2DPSMeter 0.24.3\n\nThe meter no longer goes missing. No change to any number.\n\n- **A left click on the tray icon never hides the meter any more.** It always brings the overlay back and puts right whatever was stuck (as \"Reset windows (unstick)\" does). A single click on the tray icon used to hide the overlay without a word, which looked like the meter had disappeared. To hide the overlay on purpose, use \"Hide overlay\" in the tray menu (right click).\n- **Ctrl+Shift+M brings back a hidden overlay.** When the overlay is hidden, the click-through key shows it again and leaves click-through as it was. When it is shown, the key turns click-through on or off as before.\n- **The overlay stays above the game.** If the game window ends up on top of the overlay, the meter puts the overlay back on top within a few seconds, without taking the focus from the game. Other programs' windows are left alone. In true exclusive fullscreen the overlay is not forced over the game.\n- **\"Reset windows (unstick)\" says what it fixed** in `meter.log` (hidden, off screen, or under the game), and so does each time the overlay is put back on top. If the meter still goes missing, send `meter.log`.",
+  "version": "0.24.4",
+  "published": "2026-11-24T14:19:02Z",
+  "notes": "# Aion2DPSMeter 0.24.4\n\nThe meter comes back after Win+D, and says so when a window cannot open. No change to any number.\n\n- **The overlay comes back after Win+D.** Win+D (Show Desktop) minimises the overlay. Going back to the game with Alt+Tab or a click used to leave it minimised until a tray click. Now, once the game is in front again, the overlay comes back within a few seconds, at its place and without taking the focus. This also works when it was faded for a game menu. While the desktop is showing, the meter leaves it down.\n- **The overlay keeps its place.** \"Reset windows (unstick)\" and Ctrl+Shift+M bring back a minimised overlay where it was. Before, they moved it to the top-left corner. A minimised overlay's place is no longer saved, so the meter no longer starts at the default place after one.\n- **A window that cannot open says so.** Windows' web view sometimes refuses to make new windows (Tracker, Party) while the overlay keeps working. The meter now tries once more another way. If that fails too, it shows one notice: \"A window could not open (Windows web view error). Restart the meter to get it back.\" The Party window no longer retries every few seconds in the background, and \"Reset windows (unstick)\" names the window that could not open. If you see that notice, please send `meter.log`.",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.24.3.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.24.3/Aion2DPSMeter-kit-0.24.3.zip",
-      "size": 9542321,
-      "sha256": "81e3765ae9571db534e46963140d1806620a8ce9655fdac0302f4757e822b664"
+      "name": "Aion2DPSMeter-kit-0.24.4.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.24.4/Aion2DPSMeter-kit-0.24.4.zip",
+      "size": 9562182,
+      "sha256": "7c08467142c497aa6b1788c731dc29037a826da115d5f547a199220cd7b852d6"
     }
   ],
   "signature": null
