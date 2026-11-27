@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.24.4",
-  "published": "2026-11-24T14:19:02Z",
-  "notes": "# Aion2DPSMeter 0.24.4\n\nThe meter comes back after Win+D, and says so when a window cannot open. No change to any number.\n\n- **The overlay comes back after Win+D.** Win+D (Show Desktop) minimises the overlay. Going back to the game with Alt+Tab or a click used to leave it minimised until a tray click. Now, once the game is in front again, the overlay comes back within a few seconds, at its place and without taking the focus. This also works when it was faded for a game menu. While the desktop is showing, the meter leaves it down.\n- **The overlay keeps its place.** \"Reset windows (unstick)\" and Ctrl+Shift+M bring back a minimised overlay where it was. Before, they moved it to the top-left corner. A minimised overlay's place is no longer saved, so the meter no longer starts at the default place after one.\n- **A window that cannot open says so.** Windows' web view sometimes refuses to make new windows (Tracker, Party) while the overlay keeps working. The meter now tries once more another way. If that fails too, it shows one notice: \"A window could not open (Windows web view error). Restart the meter to get it back.\" The Party window no longer retries every few seconds in the background, and \"Reset windows (unstick)\" names the window that could not open. If you see that notice, please send `meter.log`.",
+  "version": "0.25.0",
+  "published": "2026-11-27T15:39:46Z",
+  "notes": "# Aion2DPSMeter 0.25.0\n\nTwo new things, both new code that has not run on Windows yet: a card for the enemy player you target, and what your items are worth on the Exchange. No change to any damage number.\n\n- **Target card (off by default).** Turn it on in Settings → Alerts → Target card. When you Tab or click onto an enemy player (in the Abyss, a player of the other race counts as an enemy from the first Tab), a small card on top of the alerts shows their class, name, server, Abyss rank, combat power and HP. The gear score shows \"—\" until you inspect them in game. A third line counts kills both ways, how often you targeted them and when you inspected them. Targeting someone sends nothing anywhere.\n- **Targets tab.** The Party window lists the last 20 players you targeted, for this session only (nothing is saved). Each row can be looked up on the armory (only when you click Look up), or opened on abysslogs, AionFlex or in the Gear window after an inspect. ✕ forgets a row; \"Clear list\" can be undone for 5 seconds.\n- **Wealth tab (Tracker).** Your bag, warehouse and Kinah priced against the Exchange, item by item, with a net-worth line over time. Prices come from aion2.exchange, a community price site, once an hour (only the server is sent, never what you hold); you can turn that off in ⚙ Wealth. Prices are community data and can be out of date.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.24.4.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.24.4/Aion2DPSMeter-kit-0.24.4.zip",
-      "size": 9562182,
-      "sha256": "7c08467142c497aa6b1788c731dc29037a826da115d5f547a199220cd7b852d6"
+      "name": "Aion2DPSMeter-kit-0.25.0.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.25.0/Aion2DPSMeter-kit-0.25.0.zip",
+      "size": 9987491,
+      "sha256": "4651325e34fad7e239e7cdd01b13045dacdbd73642e92df925149664542ee264"
     }
   ],
   "signature": null
