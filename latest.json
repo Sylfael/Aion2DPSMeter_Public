@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.25.0",
-  "published": "2026-11-27T15:39:46Z",
-  "notes": "# Aion2DPSMeter 0.25.0\n\nTwo new things, both new code that has not run on Windows yet: a card for the enemy player you target, and what your items are worth on the Exchange. No change to any damage number.\n\n- **Target card (off by default).** Turn it on in Settings → Alerts → Target card. When you Tab or click onto an enemy player (in the Abyss, a player of the other race counts as an enemy from the first Tab), a small card on top of the alerts shows their class, name, server, Abyss rank, combat power and HP. The gear score shows \"—\" until you inspect them in game. A third line counts kills both ways, how often you targeted them and when you inspected them. Targeting someone sends nothing anywhere.\n- **Targets tab.** The Party window lists the last 20 players you targeted, for this session only (nothing is saved). Each row can be looked up on the armory (only when you click Look up), or opened on abysslogs, AionFlex or in the Gear window after an inspect. ✕ forgets a row; \"Clear list\" can be undone for 5 seconds.\n- **Wealth tab (Tracker).** Your bag, warehouse and Kinah priced against the Exchange, item by item, with a net-worth line over time. Prices come from aion2.exchange, a community price site, once an hour (only the server is sent, never what you hold); you can turn that off in ⚙ Wealth. Prices are community data and can be out of date.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
+  "version": "0.26.0",
+  "published": "2026-12-01T09:07:34Z",
+  "notes": "# Aion2DPSMeter 0.26.0\n\nA fixes release, after an outside review of the code, plus a cleaner Party window. Nothing new to learn. Like every release, it has not run on Windows before you get it.\n\n- **Party window, easier to read in the 20 seconds you have.** The gear column stays visible at the default size. Each row's chips say why someone is flagged first. The whole row opens its card, and Esc closes it. The expanded card puts what you saw with that player first. Errors no longer get cut off. The countdown reads at a glance.\n- **Forced-crit checks now use our own data.** The \"forced crit not met\" lines and the default tracked skills come from the game's own skill texts and our own recordings. The two \"skill level 20\" rules are gone (our recordings show the Specialty is what matters), and so are two lines we could not confirm.\n- **Fixes you might notice:**\n  - The Teach-a-menu preview and zoom were blank in real builds. They show again.\n  - With \"only in combat\" on, the status bar stayed visible but could not be clicked. It can now.\n  - A version that the update watcher rolled back can be tried again (Settings → About → Try again).\n  - Starting the meter in the middle of a session no longer duplicates items in the Gear and Wealth windows when you move or enchant something.\n  - If a party member is swapped mid-fight, the Buffs tab no longer gives up.\n  - \"Hide names\" also hides names in ticket alerts and the armory id in the gear export.\n  - The screen copy no longer grabs other windows while the game is not in front.\n  - Network capture is steadier when the game opens or closes connections during a fight.\n- **Under the hood:** safer handling of bad network answers, a few memory bounds, and a stricter release check.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.25.0.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.25.0/Aion2DPSMeter-kit-0.25.0.zip",
-      "size": 9987491,
-      "sha256": "4651325e34fad7e239e7cdd01b13045dacdbd73642e92df925149664542ee264"
+      "name": "Aion2DPSMeter-kit-0.26.0.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.26.0/Aion2DPSMeter-kit-0.26.0.zip",
+      "size": 10094273,
+      "sha256": "098fd4bd2135c62e252e9eddbb74b8ebb81504cabe31a2405300e4a73c13baaa"
     }
   ],
   "signature": null
