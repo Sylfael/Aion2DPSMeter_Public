@@ -34,6 +34,7 @@ These buttons only build a link and hand it to your browser; the meter itself se
 - "Open in aion2-tools" in the Gear window: the character's server and either its name or, after "Link my armory", its armory id.
 - A player's page on **abysslogs.com**.
 - A player's page on **AionFlex** (`aionflex.gg`): their server and name in the link.
+- A player's page on **aion2index** (`aion2index.com`, the name menu's "Gear" entry, since 0.27.0): their region, server and name in the link. Hidden while "Anonymize names" is on.
 
 ## What it never sends
 
