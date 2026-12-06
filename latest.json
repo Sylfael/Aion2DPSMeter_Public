@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.29.0",
-  "published": "2026-12-04T10:38:31Z",
-  "notes": "# Aion2DPSMeter 0.29.0\n\nOdyle at a glance. Like every release, it has not run on Windows before you get it.\n\n- **Odyle as a total.** Tracker → Tickets (and the status bar) can show Odyle as **Basic + charged**, as before (\"290 +340\"), or as one **Total** (\"630\"). The other form is always in the tooltip. Settings → Alerts → Tickets, or the Tickets tab's header.\n- **Energy cubes.** A new **Cubes** column shows how many energy cubes your Odyle is worth, with the leftover energy under it (\"15 cubes + 30 energy\" in the tooltip). A cube is 40 energy by default; you can change it in the same place, or turn the column off.\n- The \"full\" bar and the Odyle full alert still follow the basic energy, since only that one has a cap.\n- **Number fields in Settings** no longer jump while you type: clear a field and type a new value as usual; an empty field goes back to its value when you leave it.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
+  "version": "0.30.0",
+  "published": "2026-12-06T18:19:52Z",
+  "notes": "# Aion2DPSMeter 0.30.0\n\nTidier buff and recast panels. Like every release, it has not run on Windows before you get it.\n\n- **Only the buffs that matter.** Self buffs now hide a missing buff that nobody in your party can give you: its class is not in the party, or it is another class's self buff (Marking Shot's buff when you are not a Ranger, for example). A buff that is on you always shows. Settings → Overlays → Self buffs → \"Only buffs your party can give\" (on by default).\n- The meter learns which buffs other players can give as they land on you, so a party buff it has not seen yet from someone else stays hidden until it does once.\n- **A list per class.** Both pickers (Self buffs and Party recasts) have \"List for\": the General list, or a class. Give a class its own list (it starts as a copy of the General one) and it replaces the General list while you play that class. Classes without one keep the General list.\n- **Party recasts show the skill.** Each row now starts with the tracked skill's icon, then the player's name, the bar in their class colour, so with two Chanters you see two Power of the Storm bars, not two class emblems. Rows are grouped by skill. Settings → Overlays → Party recasts → \"Row icon\" brings back the class emblem.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.29.0.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.29.0/Aion2DPSMeter-kit-0.29.0.zip",
-      "size": 10379783,
-      "sha256": "e9d067b686ac6e934cb0e3c3104c6cd88c344fa426868e005c28e2a989a358ae"
+      "name": "Aion2DPSMeter-kit-0.30.0.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.30.0/Aion2DPSMeter-kit-0.30.0.zip",
+      "size": 10425809,
+      "sha256": "f48864eaaa93765bbda79c1585a62f6d07351c1a12a332f452061597db1ea45d"
     }
   ],
   "signature": null
