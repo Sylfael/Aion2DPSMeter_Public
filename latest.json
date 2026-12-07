@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.32.1",
-  "published": "2026-12-07T12:35:57Z",
-  "notes": "# Aion2DPSMeter 0.32.1\n\nThe rest of 0.32.0's clean-up. Nothing new to learn; the meter does less work while you play. Like every release, it has not run on Windows before you get it.\n\n- **Saving never holds up the overlay.** The meter's data files (gear, timers, pets, tickets, the people you met, records…) are now written in the background instead of on the thread that feeds the overlay. If a file cannot be written (disk full, a program holding it), the meter keeps trying as before and tells you after a few failures. On quit it finishes the last writes first.\n- **Long trash fights are split every 10 minutes** (with \"Boss fights only\" off). A grind that never paused kept growing one fight for hours; Fight details shows the split as \"split (10 min)\".\n- A little less work per packet while capturing.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
+  "version": "0.32.2",
+  "published": "2026-12-07T16:53:39Z",
+  "notes": "# Aion2DPSMeter 0.32.2\n\nA small one for the rDPS and nDPS columns. Like every release, it has not run on Windows before you get it.\n\n- **rDPS and nDPS keep up with the fight.** With the overlay's second column on rDPS or nDPS, the values now refresh with the rest of the meter (as often as your Refresh rate setting allows) instead of once every 5 seconds.\n- **The same numbers, worked out about three times faster.** The buff credit behind rDPS is computed the same way as before, to the last digit; it just costs the meter much less work, so the faster refresh costs less than the old one did. When the fight ends, the final numbers in Fight details are worked out once more over the whole fight, as before.\n- During a fight the values can still move a little as the meter learns more (who is in the party, each player's double-hit rate); the end-of-fight numbers are the ones that count.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.32.1.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.32.1/Aion2DPSMeter-kit-0.32.1.zip",
-      "size": 9078866,
-      "sha256": "834d4695b91b185c1fcd807a8780e27cf19fb83f1165cbb4ee3d50603f2b1b8a"
+      "name": "Aion2DPSMeter-kit-0.32.2.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.32.2/Aion2DPSMeter-kit-0.32.2.zip",
+      "size": 9079927,
+      "sha256": "764c318b3ab4fbe287f32a7b6f09370f96bd56e56c097654e472bb18afa62234"
     }
   ],
   "signature": null
