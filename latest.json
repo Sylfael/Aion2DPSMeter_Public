@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.31.0",
-  "published": "2026-12-06T22:25:30Z",
-  "notes": "# Aion2DPSMeter 0.31.0\n\nrDPS everywhere, plus nDPS, and buff shares that cover far more of your party's buffs. Like every release, it has not run on Windows before you get it.\n\n- **rDPS and nDPS on the overlay.** Settings → Meter → Rows → \"Second DPS column\": aDPS (as before), rDPS or nDPS. rDPS is your damage with each buff moved to the player who cast it; nDPS is your damage minus what other players' buffs added, what you did on your own. Both are estimates, for your party only, updated every few seconds during a fight; \"—\" where they cannot be worked out (solo, a dummy, no party seen).\n- **Fight details.** The Damage tab's summary shows rDPS and nDPS once the fight ends, and the Buffs tab has a new nDPS column.\n- **Every buff level counts.** Until now a buff only counted at the levels we had measured, so a Chanter's Mantra below level 20, a Templar's Fury at 16 or a Cleric's Chain of Torment at 12 added nothing. The game's own per-level values now fill every level; we checked them against the exact stat changes the game sends and they match. Light of Protection (Cleric) and Taunt's damage-tolerance cut (Templar) count too.\n- Fewer \"could not be sized\" buffs: heals, shields and damage-over-time effects seen in newer fights are now known to leave other players' damage unchanged.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
+  "version": "0.32.0",
+  "published": "2026-12-07T11:44:11Z",
+  "notes": "# Aion2DPSMeter 0.32.0\n\nA clean-up release: a review of the whole app, and every fix it called for. Little looks different; the meter is lighter, safer and more private. Like every release, it has not run on Windows before you get it.\n\n- **Lighter while you play.** In a party the overlay no longer redraws for every member's full card several times a second, each window loads only its own code, Fight details stops re-reading a fight that has ended, and the meter writes its data files less often (using a potion no longer rewrites your gear file).\n- **Fewer lost hits when your PC is busy.** A short stall no longer makes the meter give up on packets that were only late. With ExitLag or another accelerator, your browser's traffic is no longer read while the game connects directly.\n- **Fixed: a crash** that stopped the meter from finding the game when a running program had a name with non-Latin characters.\n- **Fixed: a character name in `meter.log`** (ticket alerts wrote it). The log never holds names.\n- **Anonymize names (`--anonymize`) hides more.** The short `#abc123` tags can no longer be turned back into names, and the aion2-tools and abysslogs links (which hold the real name) are hidden.\n- **Party window:** a new applicant's look-up no longer waits behind \"+ranks\" counts; after the armory or abysslogs says \"too many requests\", the meter pauses instead of asking again. Imported memo files are held to the memo limits.\n- A garbled packet can no longer put an impossible hit into a fight or your records.\n- The download is smaller.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.31.0.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.31.0/Aion2DPSMeter-kit-0.31.0.zip",
-      "size": 10434247,
-      "sha256": "5e4f5dd3c8ab6d0cd4681268b5d102300193985d74cd34c051785f45d0f9252a"
+      "name": "Aion2DPSMeter-kit-0.32.0.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.32.0/Aion2DPSMeter-kit-0.32.0.zip",
+      "size": 9059120,
+      "sha256": "301f200050964d1e8f337978c409eb420b7743e01a11658f539da7d81751c80c"
     }
   ],
   "signature": null
