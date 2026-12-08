@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.32.2",
-  "published": "2026-12-07T16:53:39Z",
-  "notes": "# Aion2DPSMeter 0.32.2\n\nA small one for the rDPS and nDPS columns. Like every release, it has not run on Windows before you get it.\n\n- **rDPS and nDPS keep up with the fight.** With the overlay's second column on rDPS or nDPS, the values now refresh with the rest of the meter (as often as your Refresh rate setting allows) instead of once every 5 seconds.\n- **The same numbers, worked out about three times faster.** The buff credit behind rDPS is computed the same way as before, to the last digit; it just costs the meter much less work, so the faster refresh costs less than the old one did. When the fight ends, the final numbers in Fight details are worked out once more over the whole fight, as before.\n- During a fight the values can still move a little as the meter learns more (who is in the party, each player's double-hit rate); the end-of-fight numbers are the ones that count.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
+  "version": "0.32.3",
+  "published": "2026-12-08T10:52:13Z",
+  "notes": "# Aion2DPSMeter 0.32.3\n\nChoose your overlay's columns, a new meaning for rDPS, and death counters that stay. Like every release, it has not run on Windows before you get it.\n\n- **Pick your columns.** Settings → Meter → Rows → Columns: turn on or off crit, aDPS, rDPS, nDPS, HPS, Shield, Overheal, Top hit, uptime and share. DPS is always shown. Go minimal with DPS alone, or show everything (more columns need a wider overlay: drag its edge). Your current layout carries over.\n- **rDPS now means what you brought to the fight:** your own damage plus what your buffs added to the others' hits. A pure damage dealer's rDPS equals their DPS; a buffer's goes above it. **nDPS** is unchanged: your damage minus what others' buffs added to it. The bars always follow DPS. Saved fights show the new rDPS too.\n- **Shield** column: the damage your shields absorbed, per second (not counted in HPS).\n- **Overheal** column: the healing that landed on full HP, as an amount and a share (\"45.2k (18%)\").\n- **Top hit** column: each player's biggest hit of the fight, skill and amount (\"Judgment 128k\"). A multi-hit counts as one hit with all its strikes.\n- **Death counters stay.** \"dead\" (red) while a player is down, then \"died\" or \"died ×2\" for the rest of the fight and after it ends. Before, a revive cleared it.\n- \"Damage + HPS\" is now simply the HPS column: Shows is damage or healing, and a click on the party number still switches them.\n- Fight details → Buffs draws its bars and orders its players by damage.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.32.2.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.32.2/Aion2DPSMeter-kit-0.32.2.zip",
-      "size": 9079927,
-      "sha256": "764c318b3ab4fbe287f32a7b6f09370f96bd56e56c097654e472bb18afa62234"
+      "name": "Aion2DPSMeter-kit-0.32.3.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.32.3/Aion2DPSMeter-kit-0.32.3.zip",
+      "size": 9078497,
+      "sha256": "1d40f614ec80ca44120ddc7088237b36c8ddabff9ac73200c6d39aa59805572a"
     }
   ],
   "signature": null
