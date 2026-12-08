@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.32.3",
-  "published": "2026-12-08T10:52:13Z",
-  "notes": "# Aion2DPSMeter 0.32.3\n\nChoose your overlay's columns, a new meaning for rDPS, and death counters that stay. Like every release, it has not run on Windows before you get it.\n\n- **Pick your columns.** Settings → Meter → Rows → Columns: turn on or off crit, aDPS, rDPS, nDPS, HPS, Shield, Overheal, Top hit, uptime and share. DPS is always shown. Go minimal with DPS alone, or show everything (more columns need a wider overlay: drag its edge). Your current layout carries over.\n- **rDPS now means what you brought to the fight:** your own damage plus what your buffs added to the others' hits. A pure damage dealer's rDPS equals their DPS; a buffer's goes above it. **nDPS** is unchanged: your damage minus what others' buffs added to it. The bars always follow DPS. Saved fights show the new rDPS too.\n- **Shield** column: the damage your shields absorbed, per second (not counted in HPS).\n- **Overheal** column: the healing that landed on full HP, as an amount and a share (\"45.2k (18%)\").\n- **Top hit** column: each player's biggest hit of the fight, skill and amount (\"Judgment 128k\"). A multi-hit counts as one hit with all its strikes.\n- **Death counters stay.** \"dead\" (red) while a player is down, then \"died\" or \"died ×2\" for the rest of the fight and after it ends. Before, a revive cleared it.\n- \"Damage + HPS\" is now simply the HPS column: Shows is damage or healing, and a click on the party number still switches them.\n- Fight details → Buffs draws its bars and orders its players by damage.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
+  "version": "0.32.4",
+  "published": "2026-12-08T11:59:44Z",
+  "notes": "# Aion2DPSMeter 0.32.4\n\nA tidier column picker, a Buff column, and a Wealth total that no longer counts the warehouse twice. Like every release, it has not run on Windows before you get it.\n\n- **Columns, easier to pick.** Settings → Meter → Rows → Columns is now its own block: Minimal / Default / Everything presets, a preview of the overlay's header as you choose, and the columns in two groups (Damage, Healing), one line each. Hover a column for the full explanation.\n- **New Buff column:** what a player's buffs added to the others' hits, per second (\"+26.6k\"); \"—\" for a player who gave nothing. rDPS is DPS plus this, so players without party buffs have an rDPS equal to their DPS, and the Buff column shows who gave what.\n- **Wealth, All characters:** the warehouse is shared by the characters of a server, so it now counts once per server (from the most recent login) instead of once per character. Each character's Kinah, bag and the rest still add up.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.32.3.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.32.3/Aion2DPSMeter-kit-0.32.3.zip",
-      "size": 9078497,
-      "sha256": "1d40f614ec80ca44120ddc7088237b36c8ddabff9ac73200c6d39aa59805572a"
+      "name": "Aion2DPSMeter-kit-0.32.4.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.32.4/Aion2DPSMeter-kit-0.32.4.zip",
+      "size": 9081443,
+      "sha256": "826a583d3b91ff2842c21c6c3eae3c900f6467eb1024d1425f043b2c52470fac"
     }
   ],
   "signature": null
