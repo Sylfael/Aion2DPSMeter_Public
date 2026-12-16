@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.33.1",
-  "published": "2026-12-16T15:24:38Z",
-  "notes": "# Aion2DPSMeter 0.33.1\n\nA fix for the Season 2 game client. Like every release, it has not run on Windows before you get it.\n\n- **\"Numbers may be wrong\" is gone.** The Season 2 client changed the layout of three game messages (the end of a skill, a monster appearing, another player appearing). 0.33.0 could not read them, so the overlay showed the amber warning for everyone. 0.33.1 reads both the Season 2 messages and those of older recordings, checked on a full Season 2 session (every message read) and on all our Season 1 recordings (unchanged).\n- **Monsters and players read in full again.** Six in ten monster appearances and every other player's appearance (class, gear) could not be read in Season 2; boss names, elites and the party checker's in-game details rely on them.\n- **Dungeon names.** The Exploration modes of Krao Cave, Urugugu Canyon and Fire Temple now show their names in the run history and the party checker.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
+  "version": "0.33.2",
+  "published": "2026-12-16T22:42:22Z",
+  "notes": "# Aion2DPSMeter 0.33.2\n\nBrawler skill names. Like every release, it has not run on Windows before you get it.\n\n- **Brawler skills have names.** About half of a Brawler's damage showed as bare numbers: the follow-up hits of Flurry and Roundhouse, Shadowslicer (Discharge Energy's follow-up) and every skill used during Rampage. They now show as \"Flurry chain 2\", \"Shadowslicer\", \"Whirlwind (Rampage)\" and so on, with the skill's icon, in Fight details. Saved fights get the names too.\n- **Brawler Specialty texts in English.** The Specialty options of the Brawler's skills were in Korean wherever the meter lists them (the Tracked skills settings, for one); they are in English now.\n- **Charges.** Ground Smash, Quake and Focused Block with their \"+1 consecutive use\" Specialty show two charges in the party recast panel.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.33.1.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.33.1/Aion2DPSMeter-kit-0.33.1.zip",
-      "size": 9097775,
-      "sha256": "bd996e5883cfd6b22d8d3d57bdef5173877895f1baa5e34a3fb9603061a1af3a"
+      "name": "Aion2DPSMeter-kit-0.33.2.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.33.2/Aion2DPSMeter-kit-0.33.2.zip",
+      "size": 9096797,
+      "sha256": "69008a5ac86c0414778789b8ceaacb07e75af36c53054c0929ee3d60482b0960"
     }
   ],
   "signature": null
