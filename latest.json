@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.32.5",
-  "published": "2026-12-09T15:35:50Z",
-  "notes": "# Aion2DPSMeter 0.32.5\n\nAn estimate of when the boss goes down. Like every release, it has not run on Windows before you get it.\n\n- **Time to kill.** During a boss fight the overlay's header shows \"kill ~2:10\" next to the frenzy timer: how long until the kill at the pace of the last minute. It turns yellow when, at that pace, the boss would reach its frenzy first.\n- It shows after the first 15 seconds of the fight and updates as the fight goes on. Phases, adds and invulnerable moments make a boss's pace uneven, so it is rough early and firms up towards the end (on our recorded kills: typically within a fifth of the time left at half HP, and within a few seconds near the end).\n- It hides in a very narrow overlay, like the next phase does.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
+  "version": "0.33.0",
+  "published": "2026-12-16T10:20:37Z",
+  "notes": "# Aion2DPSMeter 0.33.0\n\nReady for Season 2. Like every release, it has not run on Windows before you get it, and nothing here has been checked against a Season 2 fight yet: send a recording if something looks off.\n\n- **Combat Power entry checks.** Since Season 2 the game lets you into Expeditions and Transcendence by Combat Power instead of item level. The party checker now knows each dungeon's entry Combat Power from the official patch notes (Krao Cave 40K, Fire Temple 80K, Cradle of Nihility 180K / 220K, Submerged Life Temple 180K to 240K, and the others). An applicant below it fails, the room line shows \"CP ≥ 180,000\", and the CP cell turns red. The old item-level check is gone; your own rules still come first.\n- **Dungeons opening later** (Hall of Illusion, Azure Breath Island, Chalice of Muspel, Mirror of Scarlet Desire) use the planned values from the Season 2 preview. Those may change, so a player below them gets a \"check\", not a fail.\n- **Brawler.** Brawler skills now have their English names, and the Brawler is in the tracked skills picker.\n- **Class changes.** The skills that no longer always crit in Season 2 (Overhead Slam, Judgment, Quick Slice, Dark Crush and their follow-ups) are no longer left out of the crit rate, and the party checker no longer asks for them. Ruinous Blow's new extra charge shows in the recast panel. The Undefeated Mantra, Light of Protection, Experienced Counterstrike and Fury count at their new, lower Season 2 values in rDPS.\n- **Your Season 1 fights keep their numbers.** Saved fights and records from before the Season 2 maintenance are worked out with the Season 1 values.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.32.5.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.32.5/Aion2DPSMeter-kit-0.32.5.zip",
-      "size": 9084878,
-      "sha256": "3f6434d3840abe4ddc1d12bec10e05a316a28bd89a32e163a0e4b99e3152107d"
+      "name": "Aion2DPSMeter-kit-0.33.0.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.33.0/Aion2DPSMeter-kit-0.33.0.zip",
+      "size": 9098990,
+      "sha256": "2dfe1eb076f603f7750ce352a48a7509cee684edda54b007338fb4b255ae5ce7"
     }
   ],
   "signature": null
