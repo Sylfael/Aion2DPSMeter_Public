@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.33.3",
-  "published": "2026-12-18T08:20:07Z",
-  "notes": "# Aion2DPSMeter 0.33.3\n\nSmall fixes for Season 2 and for small windows. No number changes. Like every release, it has not run on Windows before you get it.\n\n- **Fight details in a narrow window.** Made small, or with a larger text size, the window squeezed the fight's name and summary into a thin column behind the fight list, and the Records tab slid past the right edge. The buttons now go under the title instead, and the tab totals step aside so every tab stays in view. The Healing tab no longer pushes Records off at the normal size either.\n- **Tracker in a narrow window.** The Tickets header no longer squeezes its text, and a boss with alerts on no longer makes the World tab scroll sideways: its alert buttons wrap.\n- **Guaranteed crits, Season 2 words.** The help for \"crit without guaranteed-crit skills\" named Overhead Slam and Dark Crush, which Season 2 no longer makes always crit. It now names skills that still do, and says that the Season 2 changes count only for fights from before the season.\n- **Brawler in the Party window.** Tracked skills now says the Brawler has no default list yet (add the skills you want shown), and \"no public parse\" for a Brawler no longer claims the public ranking was searched: the meter does not ask it for Brawlers yet.\n- The alert volume slider in the World tab has a name for screen readers.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
+  "version": "0.33.4",
+  "published": "2026-12-18T09:59:45Z",
+  "notes": "# Aion2DPSMeter 0.33.4\n\nBrawlers in the public ranking. Like every release, it has not run on Windows before you get it.\n\n- **Public parses for Brawlers.** The public Global ranking now has Brawler boards (training dummy, Bakron Hard and Rudra so far). The Party window looks Brawlers up there like every other class, so a Brawler who shows their name in the ranking gets their placement and top run, and \"no public parse\" for a Brawler again means both sources were searched.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.33.3.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.33.3/Aion2DPSMeter-kit-0.33.3.zip",
-      "size": 9101657,
-      "sha256": "a5ba9b1f421d2715a71016834c6a5fd6a4729aeb1507c9b0ffc6671a13a20b8f"
+      "name": "Aion2DPSMeter-kit-0.33.4.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.33.4/Aion2DPSMeter-kit-0.33.4.zip",
+      "size": 9101139,
+      "sha256": "0d1ab69c23dd598d8fddb54e2d92e35c0692694fc3ff4d92517c84d4da3dc3b4"
     }
   ],
   "signature": null
