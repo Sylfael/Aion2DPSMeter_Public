@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.34.1",
-  "published": "2026-12-18T20:02:27Z",
-  "notes": "# Aion2DPSMeter 0.34.1\n\nBrawler crit fix. Like every release, it has not run on Windows before you get it.\n\n- **Brawler guaranteed crits.** The crit column of Fight details leaves out the hits of skills whose Specialty makes every hit a critical hit. Brawler skills were missing from that list, so a Brawler's crit rate read too high. They are now in it: Discharge Energy with Specialty 3 and its follow-up Shadowslicer (measured: every hit crits), Chain Fist with Specialty 5 in Rampage, and Ascending Blow, Surging Cleave and Flash Step with their \"Critical Hit on hit\" Specialty. Full Force stays counted: its Specialty crits only in Rampage, which the hit itself does not show.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
+  "version": "0.34.2",
+  "published": "2026-12-19T10:14:01Z",
+  "notes": "# Aion2DPSMeter 0.34.2\n\nAccuracy at a glance. Like every release, it has not run on Windows before you get it.\n\n- **ACC column (optional).** Turn it on in Settings → Meter → Rows → Columns. It shows the share of each player's attacks that landed clean: not evaded, parried or blocked by the target. It reads a dimmed 100% when nothing was avoided and turns amber when something was. Hover the value to see how many attacks were evaded, parried and blocked, the rate on front attacks alone (back attacks are said to skip the accuracy check), and an estimate of the damage those attacks cost, with the skills that lost the most.\n- **Blocked in Fight details.** The hit quality group now shows blocked next to parry and evaded, all three as a share of attacks.\n- **Fight list badge.** A saved fight where your own attacks were evaded, parried or blocked reads \"ACC n avoided\" in the Fight details list: a sign your Accuracy fell short on that boss.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.34.1.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.34.1/Aion2DPSMeter-kit-0.34.1.zip",
-      "size": 9155466,
-      "sha256": "ed7cbb3e1c834c8ebb26b17323b4b40bf0e2dc46425f3737d8fb60d50ba75ca2"
+      "name": "Aion2DPSMeter-kit-0.34.2.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.34.2/Aion2DPSMeter-kit-0.34.2.zip",
+      "size": 9167068,
+      "sha256": "81b560aa49a66ccf8ffe04512ce02faf7245e57741d88b6429a7e8af3ed256aa"
     }
   ],
   "signature": null
