@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.36.0",
-  "published": "2026-12-20T21:45:30Z",
-  "notes": "# Aion2DPSMeter 0.36.0\n\nA new Settings window: find any setting in a second. Like every release, it has not run on Windows before you get it.\n\n- **Pages instead of endless tabs.** The groups on the left (General, Appearance, Meter, Party, Alerts, Overlays, Wealth, Capture, About) now open into short pages, about one screen each, so nothing is buried at the bottom of a long scroll. Each overlay has its own page under Overlays, with a dot showing whether it is on.\n- **Search.** Press Ctrl+F (or /) in Settings and type: \"fps\", \"hotkey\", \"opacity\", \"taskbar\"… Pick a result to jump straight to the setting; it is outlined for a moment so you see it.\n- **Cleaner pages.** Every on/off option is now a switch on the right, controls line up in one column, sections sit in cards, and long explanations fold under \"More\". Options that depend on another one stay visible, dimmed, instead of appearing and disappearing.\n- **A few settings found a better home.** Every hotkey is in General → Hotkeys; \"Game FPS in the status bar\" is in General → Status bar; \"Show the overlay in the taskbar\" is in General → Windows; party applicant alerts are in Alerts → Party applicants. The old places link to the new ones, and your choices are kept as they were.\n- **Overlays you have off can be set up beforehand**: their pages stay editable and say the changes apply when you turn them on.\n- Small screens and large text: below a certain width the groups become icons and each group's pages a strip under the title.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
+  "version": "0.37.0",
+  "published": "2026-12-20T23:54:02Z",
+  "notes": "# Aion2DPSMeter 0.37.0\n\nA polish pass over the meter and Fight details, and one look across every window. Like every release, it has not run on Windows before you get it.\n\n- **Meter overlay.** The end of a fight now shows how it ended right after the timer (KILL in green, a reset or despawn in red) and, for a frenzy you beat, \"3:37 before frenzy\". The header facts are separated by dots. The doubt mark no longer moves the party number. Death tags shrink to a dot only when a name really needs the room. The More panel uses the same switches and rows as Settings, with Windows, Actions and Quick settings headings. The footer buttons still step back in combat, but the Party count and the update dot stay readable. The status bar no longer cuts its text.\n- **Fight details.** The tabs stay at the top while you scroll and never move between tabs. The header keeps the fight on one line and its numbers on up to two, the healing totals moved next to the healing chart, the player list shows two and a half rows (scroll for more), and stat tiles have a clear edge. Records rows work with the keyboard.\n- **Every window looks like one product.** Party, Fight details, Tracker and Gear share the same tabs (with Text size on the right), cards, switches, checkboxes, menus, icon buttons and empty-page messages as the new Settings window. Custom light themes now keep their borders, checkboxes and readable item-grade colours.\n- **Fixed:** the Party badge in the footer counted expired applications and your own; it now matches the list. Clicking the × on an alert toast opened a window instead of closing the toast; it now only closes it.\n- **Lighter Class overlay.** It redraws once a second while its timers are above 10 s (ten times a second only for the last 10 s, where it shows tenths), and stops animating while it is hidden.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.36.0.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.36.0/Aion2DPSMeter-kit-0.36.0.zip",
-      "size": 9199542,
-      "sha256": "a372e8063c7d074ad53acb6410c8cd84ff0b264bdea478dca2e45ef4b51c4f2a"
+      "name": "Aion2DPSMeter-kit-0.37.0.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.37.0/Aion2DPSMeter-kit-0.37.0.zip",
+      "size": 9204662,
+      "sha256": "5b62210e626e3053d56c2ef1aa2e6db8bc9fcccb99d41f5dfa2a017a1eaac55c"
     }
   ],
   "signature": null
