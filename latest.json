@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.35.0",
-  "published": "2026-12-20T14:36:44Z",
-  "notes": "# Aion2DPSMeter 0.35.0\n\nClass overlay: your own cooldowns and buffs, where you want them. Like every release, it has not run on Windows before you get it.\n\n- **Class overlay (new, off by default).** Settings → Overlays → Class overlay. A strip of tiles for the skills you pick, in the style of the game's skill bar: the icon, a cooldown sweep, the seconds left, the charges (`1/2`) and, if you want, how many times you used it. The cooldown is the one the game sends with your own cast, so your cooldown reduction is in it. After the skills, the buffs you pick light up with their seconds left.\n- **Buff gauges.** Up to four gauges, each tracking one of your buffs as a bar or a ring that drains smoothly from the moment it lands to the moment it ends, and restarts when it is refreshed.\n- **Place everything where you want.** Press Ctrl+Shift+P: the overlay covers your screen while you drag the strip and each gauge anywhere on that monitor (a bar gauge also by its right edge). Outside of that, it takes only the room its pieces need and never takes a click. It is all one window, so it costs about as much memory as one panel.\n- **Per class, Brawler first.** Each class keeps its own lists. The Brawler comes ready: Exploding Fist, Ascending Blow, Full Force and Focused Block; Martial Spirit (Ground Smash's 3 s buff), Phantom, Pulverize and Ferocity, with Gauge 1 on Martial Spirit. Rampage casts count for the normal skill.\n- Not yet: a cooldown that a proc resets or shortens after the cast keeps counting until your next cast of it.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
+  "version": "0.36.0",
+  "published": "2026-12-20T21:45:30Z",
+  "notes": "# Aion2DPSMeter 0.36.0\n\nA new Settings window: find any setting in a second. Like every release, it has not run on Windows before you get it.\n\n- **Pages instead of endless tabs.** The groups on the left (General, Appearance, Meter, Party, Alerts, Overlays, Wealth, Capture, About) now open into short pages, about one screen each, so nothing is buried at the bottom of a long scroll. Each overlay has its own page under Overlays, with a dot showing whether it is on.\n- **Search.** Press Ctrl+F (or /) in Settings and type: \"fps\", \"hotkey\", \"opacity\", \"taskbar\"… Pick a result to jump straight to the setting; it is outlined for a moment so you see it.\n- **Cleaner pages.** Every on/off option is now a switch on the right, controls line up in one column, sections sit in cards, and long explanations fold under \"More\". Options that depend on another one stay visible, dimmed, instead of appearing and disappearing.\n- **A few settings found a better home.** Every hotkey is in General → Hotkeys; \"Game FPS in the status bar\" is in General → Status bar; \"Show the overlay in the taskbar\" is in General → Windows; party applicant alerts are in Alerts → Party applicants. The old places link to the new ones, and your choices are kept as they were.\n- **Overlays you have off can be set up beforehand**: their pages stay editable and say the changes apply when you turn them on.\n- Small screens and large text: below a certain width the groups become icons and each group's pages a strip under the title.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.35.0.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.35.0/Aion2DPSMeter-kit-0.35.0.zip",
-      "size": 9186349,
-      "sha256": "c59f57cbb0ec7fe3f6c9eb49cee3e576e3b4a2f0c185c9d81960098c866fe454"
+      "name": "Aion2DPSMeter-kit-0.36.0.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.36.0/Aion2DPSMeter-kit-0.36.0.zip",
+      "size": 9199542,
+      "sha256": "a372e8063c7d074ad53acb6410c8cd84ff0b264bdea478dca2e45ef4b51c4f2a"
     }
   ],
   "signature": null
