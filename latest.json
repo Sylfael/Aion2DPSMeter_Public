@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.34.2",
-  "published": "2026-12-19T10:14:01Z",
-  "notes": "# Aion2DPSMeter 0.34.2\n\nAccuracy at a glance. Like every release, it has not run on Windows before you get it.\n\n- **ACC column (optional).** Turn it on in Settings → Meter → Rows → Columns. It shows the share of each player's attacks that landed clean: not evaded, parried or blocked by the target. It reads a dimmed 100% when nothing was avoided and turns amber when something was. Hover the value to see how many attacks were evaded, parried and blocked, the rate on front attacks alone (back attacks are said to skip the accuracy check), and an estimate of the damage those attacks cost, with the skills that lost the most.\n- **Blocked in Fight details.** The hit quality group now shows blocked next to parry and evaded, all three as a share of attacks.\n- **Fight list badge.** A saved fight where your own attacks were evaded, parried or blocked reads \"ACC n avoided\" in the Fight details list: a sign your Accuracy fell short on that boss.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
+  "version": "0.35.0",
+  "published": "2026-12-20T14:36:44Z",
+  "notes": "# Aion2DPSMeter 0.35.0\n\nClass overlay: your own cooldowns and buffs, where you want them. Like every release, it has not run on Windows before you get it.\n\n- **Class overlay (new, off by default).** Settings → Overlays → Class overlay. A strip of tiles for the skills you pick, in the style of the game's skill bar: the icon, a cooldown sweep, the seconds left, the charges (`1/2`) and, if you want, how many times you used it. The cooldown is the one the game sends with your own cast, so your cooldown reduction is in it. After the skills, the buffs you pick light up with their seconds left.\n- **Buff gauges.** Up to four gauges, each tracking one of your buffs as a bar or a ring that drains smoothly from the moment it lands to the moment it ends, and restarts when it is refreshed.\n- **Place everything where you want.** Press Ctrl+Shift+P: the overlay covers your screen while you drag the strip and each gauge anywhere on that monitor (a bar gauge also by its right edge). Outside of that, it takes only the room its pieces need and never takes a click. It is all one window, so it costs about as much memory as one panel.\n- **Per class, Brawler first.** Each class keeps its own lists. The Brawler comes ready: Exploding Fist, Ascending Blow, Full Force and Focused Block; Martial Spirit (Ground Smash's 3 s buff), Phantom, Pulverize and Ferocity, with Gauge 1 on Martial Spirit. Rampage casts count for the normal skill.\n- Not yet: a cooldown that a proc resets or shortens after the cast keeps counting until your next cast of it.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.34.2.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.34.2/Aion2DPSMeter-kit-0.34.2.zip",
-      "size": 9167068,
-      "sha256": "81b560aa49a66ccf8ffe04512ce02faf7245e57741d88b6429a7e8af3ed256aa"
+      "name": "Aion2DPSMeter-kit-0.35.0.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.35.0/Aion2DPSMeter-kit-0.35.0.zip",
+      "size": 9186349,
+      "sha256": "c59f57cbb0ec7fe3f6c9eb49cee3e576e3b4a2f0c185c9d81960098c866fe454"
     }
   ],
   "signature": null
