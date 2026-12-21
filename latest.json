@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.38.0",
-  "published": "2026-12-21T00:48:43Z",
-  "notes": "# Aion2DPSMeter 0.38.0\n\nThe second half of the polish pass: Party window, Gear, Tracker, toasts and panels. Like every release, it has not run on Windows before you get it.\n\n- **Toasts.** Every toast now has the same shape, with a coloured edge and a small icon for its kind (bell for bosses, ticket, armor for gear, trophy for records, people for applicants, paw for pets), so you can tell them apart at a glance mid-fight. Applicant and record toasts keep up to three lines so their numbers stay visible. The record toast is no longer the boss-warning amber.\n- **Tracker.** World's columns now line up across every map, boss names stay readable in a small window or with large text, the per-boss \"Alert\" is a quiet bell button and the lead-time chips are calmer (the chosen ones are bold). Tickets reads more cleanly, and Wealth's \"Prices are off\" note links to the setting.\n- **Gear.** The header keeps your character and armory link on top, and Build, Side and \"Also keep for\" sit in one toolbar under the tabs, in the same place on every tab. The summary uses labelled tiles, Best next upgrades is one tidy card, and the Keep / Replace / Sync tags read as labels, not buttons. At the smallest window the content shows straight away.\n- **Party window.** Targets' \"forget\" moved next to the other row actions, GS no longer disappears in a narrow window, the name menu opens below the name instead of over the links, and the room line and footer adapt to text size.\n- **Panels.** The timer bar's rows are separated and say \"+1 more\"; placement mode has a larger Done button. On the Class overlay the seconds sit above the charges badge (\"1/2\") instead of under it.\n- **Custom light themes:** states, stars, chips, links and Gear tags are now dark enough to read.\n- **Lighter in the background.** The alert sound releases its audio between alerts. The Class overlay now truly stops drawing while it is hidden: in 0.37.0 its cooldown sweeps and gauge bars kept animating behind the scenes; measured, a hidden Class overlay went from 60 frames a second to under 1.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
+  "version": "0.38.1",
+  "published": "2026-12-21T13:20:36Z",
+  "notes": "# Aion2DPSMeter 0.38.1\n\nA fix for placing panels around the Class overlay. Like every release, it has not run on Windows before you get it.\n\n- **Placement mode (Ctrl+Shift+P) with the Class overlay on.** The Class overlay covers your screen while you place it, and in 0.35.0 to 0.38.0 that also caught every click meant for the other panels, so the Self buffs, Party recasts, timer bar and target popup could not be moved. Now it only takes the mouse over its strip, its gauges and its Done bar: everywhere else your click goes to the panel (or the meter) underneath, so you can drag it as before.\n- A panel that sits right under the strip or a gauge is still covered by it: move the Class overlay's piece aside first.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.38.0.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.38.0/Aion2DPSMeter-kit-0.38.0.zip",
-      "size": 9205674,
-      "sha256": "9c906a99d520573674a97df90b7b7378bfea3f9a1e84da4febdd2f87d753f7d1"
+      "name": "Aion2DPSMeter-kit-0.38.1.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.38.1/Aion2DPSMeter-kit-0.38.1.zip",
+      "size": 9220521,
+      "sha256": "e5c4c0a309ce7d04ecaabf0b08cd7364adc4cd3eded9eb1b9b77961b73ef36cd"
     }
   ],
   "signature": null
