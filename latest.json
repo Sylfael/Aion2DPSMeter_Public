@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.38.1",
-  "published": "2026-12-21T13:20:36Z",
-  "notes": "# Aion2DPSMeter 0.38.1\n\nA fix for placing panels around the Class overlay. Like every release, it has not run on Windows before you get it.\n\n- **Placement mode (Ctrl+Shift+P) with the Class overlay on.** The Class overlay covers your screen while you place it, and in 0.35.0 to 0.38.0 that also caught every click meant for the other panels, so the Self buffs, Party recasts, timer bar and target popup could not be moved. Now it only takes the mouse over its strip, its gauges and its Done bar: everywhere else your click goes to the panel (or the meter) underneath, so you can drag it as before.\n- A panel that sits right under the strip or a gauge is still covered by it: move the Class overlay's piece aside first.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
+  "version": "0.38.2",
+  "published": "2026-12-21T17:27:07Z",
+  "notes": "# Aion2DPSMeter 0.38.2\n\nSeason 2 buff and skill names. Like every release, it has not run on Windows before you get it.\n\n- **New Season 2 buffs now have their own names** instead of the skill that gives them: Inspiration (Ranger, after Burst Arrow), Overheated (Sorcerer, after Hellfire), Barrage and Precision (Ranger), Frenzy (Gladiator), Power of Judgment (Templar), Killing Intent (Assassin), Winter's Fragment and Chill (Sorcerer). Insignia is now shown as a buff on the Assassin, as the game changed it.\n- **Skill names:** the Chanter's Sprint Mantra is now Tempest's Call, with its new icon. Several combo steps that read \"chain 3\" now have their real names: Wrathful Strike, Desperate Strike, Swift Slice, Savage Smash and Discharge.\n- Names for the new buffs come from the official patch notes; if one reads differently on your buff bar, tell us.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.38.1.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.38.1/Aion2DPSMeter-kit-0.38.1.zip",
-      "size": 9220521,
-      "sha256": "e5c4c0a309ce7d04ecaabf0b08cd7364adc4cd3eded9eb1b9b77961b73ef36cd"
+      "name": "Aion2DPSMeter-kit-0.38.2.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.38.2/Aion2DPSMeter-kit-0.38.2.zip",
+      "size": 9225039,
+      "sha256": "37da30a24b058cd1491c09d7bfa55198a594bc2921d555992d0f153fe6f2e33f"
     }
   ],
   "signature": null
