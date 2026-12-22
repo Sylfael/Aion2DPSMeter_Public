@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.39.2",
-  "published": "2026-12-22T17:01:40Z",
-  "notes": "# Aion2DPSMeter 0.39.2\n\nGear window: it now knows Season 2 gear, and picks the right line to Sync on a tie. Like every release, it has not run on Windows before you get it.\n\n- **Season 2 items are recognised.** 0.39.0 and 0.39.1 showed most Season 2 gear as \"unknown item\", gave it no score, and left it out of \"Best next upgrades\" without a word. Soaring Daeva armor and accessories, the Brawler's Soaring Daeva weapon and Afflicted Bakarma accessories now have names, scores, keep / replace verdicts and Sync or re-engrave advice.\n- **Named, but without Sync advice yet,** because their odds are not known: Leaping Daeva gear, Heroic gear such as Ancient Spirit, and the Season 2 weapons of the other classes.\n- **Sync picks the useless line first.** When you already had enough Accuracy for the content you picked, the Gear window could name an Accuracy line for a Sync while Natural HP Regen, MP or another line that never adds damage was on the same item. That line now goes first.\n- **Unknown items are counted.** If you wear something newer than the meter's item list, the Gear window says how many items it could not judge, above the upgrades.\n- **The sixth Arcana card, the Scales, has its name.** Season 2 cards (Punishment, Protection, Indomitability) are shown but not graded yet: their set bonuses are not in the model.",
+  "version": "0.39.3",
+  "published": "2026-12-22T20:33:04Z",
+  "notes": "# Aion2DPSMeter 0.39.3\n\nThree new overlay layouts, the game's own names on every follow-up skill and theostone, and a real cause found for the Class overlay's stutters. Like every release, it has not run on Windows before you get it.\n\n- **Three new layouts** (Settings → Appearance → Layout, size and icons → Overlay layout). Your theme, columns, sizes and icons work in all of them; Classic stays the default.\n  - **Ledger:** exact numbers in ruled columns, with the damage as a thin line under each row.\n  - **Scoreboard:** big DPS figures on solid plates, with class-coloured tiles.\n  - **Focus:** your own numbers large on top with the gap to the players above and below you, and the party as a compact list.\n- **Fewer stutters with the Class overlay.** Since 0.36.0 its window changed size by a few pixels on every skill press and every cooldown that ended, right over the game. It no longer does. It also redraws about 5 times a second instead of 32, and you can choose the rate (Settings → Class overlay → Redraws). I could not time the game itself, so please tell me whether the stutters are gone.\n- **Panels that list your buffs** no longer shrink and grow with each one.\n- **The overlay needs about a quarter less work per update** in big fights.\n- **Real names.** \"Flurry chain 2\", \"Snipe chain 3\" and the like now read Torrent, Spiral Arrow, and so on, and theostones show their name (Tassin's Command) instead of a number. The skills of an Elementalist's spirits are still shown as \"Fire Spirit skill\".\n- **Real icons.** Follow-up skills and the Brawler's Rampage forms show their own icon instead of the first skill's, and theostones have one at last.\n- **Tidier buff lists in Fight details:** effects the game sends only as a number are folded under \"N without a name\". Healing potions and spirit effects have a name.\n- **Casts in Fight details:** an effect that triggers by itself (a theostone, a passive, Phantom) shows \"—\" instead of a count of its hits, and no longer adds to your total casts.\n- **To help find what is left:** with Game FPS on, `meter.log` notes each long frame of the game and what the meter did just before it.",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.39.2.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.39.2/Aion2DPSMeter-kit-0.39.2.zip",
-      "size": 9462817,
-      "sha256": "3398d0e5fe7b84f04744ff490d59c356a5ee8fcfff4c62ed3cea5f13edac3f57"
+      "name": "Aion2DPSMeter-kit-0.39.3.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.39.3/Aion2DPSMeter-kit-0.39.3.zip",
+      "size": 9463014,
+      "sha256": "51c45c620e265e81ada49ebd1e08db096a65abbc577c3a8728504d42ef3740dd"
     }
   ],
   "signature": null
