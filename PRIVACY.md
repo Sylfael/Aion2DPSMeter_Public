@@ -40,7 +40,8 @@ These buttons only build a link and hand it to your browser; the meter itself se
 
 - **Combat logs or fight data.** Damage, skills, buffs and the fight history are kept only on your PC.
 - **Share images.** The share button puts an image of the fight on your clipboard (or saves it in `Documents\Aion2DPSMeter\`); nothing is uploaded. Where you paste it is up to you, and "Hide other players' names" replaces their names with their class.
-- **Your gear.** The Gear window scores items on your PC with aion2-tools' tables, which ship inside the meter; no item is sent anywhere to be scored.
+- **Stats code.** "Copy stats code" in the Gear window puts one line of text on your clipboard: your own character's class, level, Combat Power, stats, skill levels, gear, the buffs of your last boss fight and your Accuracy record. No name, no server and no other player is in it. Nothing is sent: where you paste it is up to you.
+- **Your gear.** The Gear window works out scores and damage on your PC with aion2-tools' tables, which ship inside the meter; no item and no stat is sent anywhere for it. What you pick under "Your fight" (content, food, scrolls, buffs) is kept with the window's settings.
 - **Other players' data to any server of ours.** There is no server of ours. Names go only to the armory and abysslogs look-ups above.
 - **Telemetry**: no analytics, usage statistics or automatic crash reports.
 - **The game traffic itself.** The meter does not upload it, and it never sends anything to the game.
@@ -55,7 +56,7 @@ These buttons only build a link and hand it to your browser; the meter itself se
 
 | File or folder | What it holds |
 |---|---|
-| `history\` | The fight history (up to 300 fights or 512 MiB): every player's name, class, damage, skills and buffs in each saved fight |
+| `history\` | The fight history (up to 300 fights or 512 MiB): every player's name, class, damage, skills and buffs in each saved fight. For your own character also your stats at the start and each change of them during the fight, your gear, and how many of your attacks were avoided |
 | `party-store.json` | Your notes and black or white lists for players, with their names and servers. "Export" in Settings → Party writes them to a file in `Documents\Aion2DPSMeter\` that you choose to keep or share |
 | `people.json` | What your fights saw of other players: for each player in your fights, their name and server, the specialties of their skills as last seen, how many fights you shared and the last date |
 | `together.json` | Runs with other players: for each player you fought a boss beside, the date, boss, DPS, share and deaths of your last 20 fights together, and their skill shares in the latest long kill. Rebuilt from the fight history when deleted |
