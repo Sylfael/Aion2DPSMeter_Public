@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.39.1",
-  "published": "2026-12-22T12:10:40Z",
-  "notes": "# Aion2DPSMeter 0.39.1\n\nClass overlay: timers that match the game, and fewer redraws. Like every release, it has not run on Windows before you get it.\n\n- **Cooldowns follow the game.** The Class overlay used to count down the cooldown a skill started with, whatever happened next. It now follows the changes the server sends for your own skills: cuts (Typhoon Flurry on Exploding Fist and Ascending Blow), full resets, and charges coming back. Your own row in Party recasts follows them too. Other players' cooldowns are not sent to you, so their rows stay an estimate.\n- **Micro stutters: a likely cause reduced.** While a buff or a cooldown was running, the Class overlay redrew itself on every frame of your monitor, on top of the game. It now redraws about 32 times a second in our test, down from 60 on a 60 Hz screen; faster screens should gain more. Bars and sweeps move in small steps, so they look slightly less smooth. We could not measure this in the game: if you still feel stutters when you press a buff, turn the Class overlay off for a moment and tell us whether they stop.\n- **Correction to the 0.39.0 notes:** the Season 2 buff change moves rDPS and nDPS by usually less than 0.3 %, slightly more in a very short fight.\n- If something looks wrong, please send `meter.log` (it never holds other players' names).",
+  "version": "0.39.2",
+  "published": "2026-12-22T17:01:40Z",
+  "notes": "# Aion2DPSMeter 0.39.2\n\nGear window: it now knows Season 2 gear, and picks the right line to Sync on a tie. Like every release, it has not run on Windows before you get it.\n\n- **Season 2 items are recognised.** 0.39.0 and 0.39.1 showed most Season 2 gear as \"unknown item\", gave it no score, and left it out of \"Best next upgrades\" without a word. Soaring Daeva armor and accessories, the Brawler's Soaring Daeva weapon and Afflicted Bakarma accessories now have names, scores, keep / replace verdicts and Sync or re-engrave advice.\n- **Named, but without Sync advice yet,** because their odds are not known: Leaping Daeva gear, Heroic gear such as Ancient Spirit, and the Season 2 weapons of the other classes.\n- **Sync picks the useless line first.** When you already had enough Accuracy for the content you picked, the Gear window could name an Accuracy line for a Sync while Natural HP Regen, MP or another line that never adds damage was on the same item. That line now goes first.\n- **Unknown items are counted.** If you wear something newer than the meter's item list, the Gear window says how many items it could not judge, above the upgrades.\n- **The sixth Arcana card, the Scales, has its name.** Season 2 cards (Punishment, Protection, Indomitability) are shown but not graded yet: their set bonuses are not in the model.",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.39.1.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.39.1/Aion2DPSMeter-kit-0.39.1.zip",
-      "size": 9458786,
-      "sha256": "ae573d30c9bd6cb7bc418a4391c967ff39254c1c7b92f931aeb828d80e114003"
+      "name": "Aion2DPSMeter-kit-0.39.2.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.39.2/Aion2DPSMeter-kit-0.39.2.zip",
+      "size": 9462817,
+      "sha256": "3398d0e5fe7b84f04744ff490d59c356a5ee8fcfff4c62ed3cea5f13edac3f57"
     }
   ],
   "signature": null
