@@ -77,7 +77,7 @@ These buttons only build a link and hand it to your browser; the meter itself se
 
 **`%LOCALAPPDATA%\Aion2DPSMeter\logs\`**: `meter.log`, a diagnostic log, and `meter.prev.log`, the log of the run before. A new log starts with each start (a start after an update adds to the last one). It contains no player names, but it does contain file paths, such as the folder the meter runs from and the files you export, and **those paths include your Windows user name**. Look through it before you send it to someone.
 
-**`%LOCALAPPDATA%\dev.sylfael.aion2dpsmeter\`**: the app's web view data, which holds the ⚙ settings and your theme.
+**`%LOCALAPPDATA%\dev.sylfael.aion2dpsmeter\`**: the app's web view data, which holds the ⚙ settings and your theme. Since 0.40.0 also the Soul Binding lines you lock in the Gear window, listed under your own character's server and name, with the item and the line. Nothing of it is sent.
 
 **`Documents\Aion2DPSMeter\`**: only what you save there yourself: share images (when the clipboard is not used), "Export" of your notes and lists, your theme, and the pet export for aion2-tools.
 
