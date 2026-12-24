@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.40.0",
-  "published": "2026-12-24T08:21:25Z",
-  "notes": "# Aion2DPSMeter 0.40.0\n\nLock the Soul Binding lines you want to keep. Like every release, it has not run on Windows before you get it.\n\n- **A padlock on each Soul Binding line** of the items you wear, Unique or higher (Gear window → Equipped, open an item). Lock a line and the meter never names it as the one to Sync, not even as a long shot, and stops advising a Reset for that item, because a Reset would reroll the locked line too.\n- **A locked line reads \"Keep\"**, with \"locked by you\" as the reason. Its score and its damage do not change.\n- **Every line locked or worth keeping?** The item says \"Keep all lines\", and tells you that unlocking one brings its Sync back.\n- **Keep now always means keep.** When the window shows damage at your own stats, a line marked \"Keep\" is no longer listed as a long shot, and an item with a \"Keep\" line no longer gets a Reset advised, even when a Reset would gain on average.\n- **Locks are remembered** on this PC, for each of your characters. A lock goes when its line leaves the item or you wear another item in that slot. Bag items and players you inspect have no padlock.",
+  "version": "0.41.0",
+  "published": "2026-12-24T14:34:05Z",
+  "notes": "# Aion2DPSMeter 0.41.0\n\nYour worn gear as cards in the Gear window. Like every release, it has not run on Windows before you get it.\n\n- **One card per item** on the Equipped and Inspected tabs, instead of a table row. Each card shows the item's one next step (Sync, Reset, re-engrave, or an Arcana's Enhance or Transmute) with its chance and gain, every Soul Binding line with its verdict and the reason, and the stones. \"More\" holds the rest, and \"Details\" opens the side panel as before.\n- **The padlock is on the card.** Lock or unlock a line there, without opening the item. The cards stay where they are when you do.\n- **Find what to do next.** Show all items, only those with a next step, or only those with a locked line (your own gear). Sort by slot, or by best step first. The first five of \"Best next upgrades\" carry their place, #1 to #5.\n- **A line with a stat the meter does not know yet** is shown as \"Not judged\", and the other lines of that item keep their verdicts and padlocks.\n- **Light themes:** the words \"Keep\" and \"Replace\" are readable now.\n- **Narrow window:** the side panel sits under the cards instead of covering them.\n\nThe advice itself has not changed: same scores, same figures, same steps as 0.40.0. \"Bag & storage\" and \"Bought & sold\" keep their tables.",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.40.0.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.40.0/Aion2DPSMeter-kit-0.40.0.zip",
-      "size": 9466693,
-      "sha256": "1373899ac3ffe38dc73035f45e068788e2c4d9643719af26686a6c7f2fa1a790"
+      "name": "Aion2DPSMeter-kit-0.41.0.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.41.0/Aion2DPSMeter-kit-0.41.0.zip",
+      "size": 9470345,
+      "sha256": "945ab238723f3559e28fee75f9bb5e92f44811e7eaa7aa708939cc3ff38ce7ce"
     }
   ],
   "signature": null
