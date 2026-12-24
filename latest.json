@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.39.4",
-  "published": "2026-12-23T11:03:56Z",
-  "notes": "# Aion2DPSMeter 0.39.4\n\nThe Class overlay comes back in combat, a new picture for \"Copy as image\", and a round of small fixes. Like every release, it has not run on Windows before you get it.\n\n- **Fixed: the Class overlay did not appear in combat** when \"Show when\" had Idle unticked. This came with 0.39.3; ticking Idle was the way around it, and you can untick it again.\n- **Copy as image, redrawn.** It now shows how the fight ended (\"Kill\", \"Wipe at 23%\"), the boss's HP over the fight with staggers and deaths, total damage and healing, each player's HPS and, in a party, rDPS, and your top skills with their icons. The bars no longer run behind the numbers. On a training dummy or solo you get your own skills: casts, crit, highest hit, DPS and share.\n- **A window that hits an error comes back** by itself instead of staying blank; if it keeps failing it says so, with a Reload button.\n- **Overlay layout in the More panel**, with a line that says what each layout does.\n- **Focus:** your name gets the whole line when there is nobody to compare you with.\n- **Scoreboard and Ledger:** the status bar has the layout's corners when it sits on top, too.\n- **The \"Game FPS unavailable\" alert** opens the page that has the fix, and the command there has a copy button.\n- **Buff and skill lists:** a search also opens the unnamed buffs, a full list says so, and replacing or removing a class's list asks first.\n- **Easier to read:** the red alert count.\n- **Less work:** a new frame rate or ping redraws the status bar alone, and a hidden Gear window does less when you loot.",
+  "version": "0.40.0",
+  "published": "2026-12-24T08:21:25Z",
+  "notes": "# Aion2DPSMeter 0.40.0\n\nLock the Soul Binding lines you want to keep. Like every release, it has not run on Windows before you get it.\n\n- **A padlock on each Soul Binding line** of the items you wear, Unique or higher (Gear window → Equipped, open an item). Lock a line and the meter never names it as the one to Sync, not even as a long shot, and stops advising a Reset for that item, because a Reset would reroll the locked line too.\n- **A locked line reads \"Keep\"**, with \"locked by you\" as the reason. Its score and its damage do not change.\n- **Every line locked or worth keeping?** The item says \"Keep all lines\", and tells you that unlocking one brings its Sync back.\n- **Keep now always means keep.** When the window shows damage at your own stats, a line marked \"Keep\" is no longer listed as a long shot, and an item with a \"Keep\" line no longer gets a Reset advised, even when a Reset would gain on average.\n- **Locks are remembered** on this PC, for each of your characters. A lock goes when its line leaves the item or you wear another item in that slot. Bag items and players you inspect have no padlock.",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.39.4.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.39.4/Aion2DPSMeter-kit-0.39.4.zip",
-      "size": 9462982,
-      "sha256": "e27f90d2d06c0390606c697b5e353ad101ffb86c42f5b6b750aeac13ec57e98b"
+      "name": "Aion2DPSMeter-kit-0.40.0.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.40.0/Aion2DPSMeter-kit-0.40.0.zip",
+      "size": 9466693,
+      "sha256": "1373899ac3ffe38dc73035f45e068788e2c4d9643719af26686a6c7f2fa1a790"
     }
   ],
   "signature": null
