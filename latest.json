@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.41.0",
-  "published": "2026-12-24T14:34:05Z",
-  "notes": "# Aion2DPSMeter 0.41.0\n\nYour worn gear as cards in the Gear window. Like every release, it has not run on Windows before you get it.\n\n- **One card per item** on the Equipped and Inspected tabs, instead of a table row. Each card shows the item's one next step (Sync, Reset, re-engrave, or an Arcana's Enhance or Transmute) with its chance and gain, every Soul Binding line with its verdict and the reason, and the stones. \"More\" holds the rest, and \"Details\" opens the side panel as before.\n- **The padlock is on the card.** Lock or unlock a line there, without opening the item. The cards stay where they are when you do.\n- **Find what to do next.** Show all items, only those with a next step, or only those with a locked line (your own gear). Sort by slot, or by best step first. The first five of \"Best next upgrades\" carry their place, #1 to #5.\n- **A line with a stat the meter does not know yet** is shown as \"Not judged\", and the other lines of that item keep their verdicts and padlocks.\n- **Light themes:** the words \"Keep\" and \"Replace\" are readable now.\n- **Narrow window:** the side panel sits under the cards instead of covering them.\n\nThe advice itself has not changed: same scores, same figures, same steps as 0.40.0. \"Bag & storage\" and \"Bought & sold\" keep their tables.",
+  "version": "0.42.0",
+  "published": "2026-12-29T13:26:20Z",
+  "notes": "# Aion2DPSMeter 0.42.0\n\nThe new Season 2 gear in the Gear window. Like every release, it has not run on Windows before you get it.\n\n- **Season 2 sets have their names:** Durvati (Dying Dramata's Nest), Afflicted Bakarma, Ancient Spirit, and the crafted Noble, Horned and Splendent Dragon Lord gear, instead of \"unknown item\".\n- **Durvati and the Heroic sets are judged on their own ranges.** Score, verdict per line, Sync, Reset and \"Best next upgrades\" now use what these items can really roll on Global. This covers the Durvati set, the Season 2 weapons, Ancient Spirit and the crafted Dragon Lord sets.\n- **The Heroic odds are an estimate.** The game's odds for Heroic gear on Global were not read yet, so they come from Unique gear and from Korea's Heroic values. Take a chance on a Heroic item as a guide, not a promise.\n\nNot there yet: Celestial and Demonic Dragon Lord gear can still show as \"unknown item\". Your other gear keeps its scores and advice.",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.41.0.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.41.0/Aion2DPSMeter-kit-0.41.0.zip",
-      "size": 9470345,
-      "sha256": "945ab238723f3559e28fee75f9bb5e92f44811e7eaa7aa708939cc3ff38ce7ce"
+      "name": "Aion2DPSMeter-kit-0.42.0.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.42.0/Aion2DPSMeter-kit-0.42.0.zip",
+      "size": 9478264,
+      "sha256": "4b4dc6a90ffbcf7e3cfe316496f985f719e55aae803423d58fc5823c66d36271"
     }
   ],
   "signature": null
