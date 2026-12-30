@@ -1,15 +1,15 @@
 {
   "format": "a2meter-update/1",
-  "version": "0.42.0",
-  "published": "2026-12-29T13:26:20Z",
-  "notes": "# Aion2DPSMeter 0.42.0\n\nThe new Season 2 gear in the Gear window. Like every release, it has not run on Windows before you get it.\n\n- **Season 2 sets have their names:** Durvati (Dying Dramata's Nest), Afflicted Bakarma, Ancient Spirit, and the crafted Noble, Horned and Splendent Dragon Lord gear, instead of \"unknown item\".\n- **Durvati and the Heroic sets are judged on their own ranges.** Score, verdict per line, Sync, Reset and \"Best next upgrades\" now use what these items can really roll on Global. This covers the Durvati set, the Season 2 weapons, Ancient Spirit and the crafted Dragon Lord sets.\n- **The Heroic odds are an estimate.** The game's odds for Heroic gear on Global were not read yet, so they come from Unique gear and from Korea's Heroic values. Take a chance on a Heroic item as a guide, not a promise.\n\nNot there yet: Celestial and Demonic Dragon Lord gear can still show as \"unknown item\". Your other gear keeps its scores and advice.",
+  "version": "0.43.0",
+  "published": "2026-12-30T17:18:54Z",
+  "notes": "# Aion2DPSMeter 0.43.0\n\nYour character in the Abyss format, for tools that read it. Like every release, it has not run on Windows before you get it.\n\n- **\"Copy for Abyss tools\"** in the Gear window (Equipped tab, under \"Copy stats code\") copies your own character as an `ABYSS_CHAR_V2` text: stats, skills with their Specialties, genus, pets, titles, wings, skins and Pantheon. Paste it into a tool that reads that format.\n- **Your name and server are in that text**, because the format asks for them. \"Copy stats code\" still leaves them out. The text only goes to your clipboard; the meter sends it nowhere.\n- **The meter has to see you log in.** The game sends titles, wings, skins and the rest at login, on a character switch and when you enter an instance. If the meter was started later, the button tells you to log in again. A new title or Specialty is in the text after the next of those.\n\nGood to know: something newer than the meter's lists shows as \"Title 123\" with its number right, and the Specialty texts of classes other than Brawler can be an older wording. The text says it was written by this meter, so a tool that accepts only the original program's exports could refuse it.",
   "min_version": null,
   "assets": [
     {
-      "name": "Aion2DPSMeter-kit-0.42.0.zip",
-      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.42.0/Aion2DPSMeter-kit-0.42.0.zip",
-      "size": 9478264,
-      "sha256": "4b4dc6a90ffbcf7e3cfe316496f985f719e55aae803423d58fc5823c66d36271"
+      "name": "Aion2DPSMeter-kit-0.43.0.zip",
+      "url": "https://raw.githubusercontent.com/Sylfael/aion2dpsmeter_public/main/releases/0.43.0/Aion2DPSMeter-kit-0.43.0.zip",
+      "size": 9648151,
+      "sha256": "75059b1154c5b398707f61b9ffbf235537c8e014290d17826cb60744d8540ccb"
     }
   ],
   "signature": null
