@@ -35,10 +35,11 @@ These buttons only build a link and hand it to your browser; the meter itself se
 - A player's page on **abysslogs.com**.
 - A player's page on **AionFlex** (`aionflex.gg`): their server and name in the link.
 - A player's page on **aion2index** (`aion2index.com`, the name menu's "Gear" entry, since 0.27.0): their region, server and name in the link. Hidden while "Anonymize names" is on.
+- A player's page on **notmeter.com** (the name menu, since 0.44.0): their server, name and region in the link. Hidden while "Anonymize names" is on.
 
 ## What it never sends
 
-- **Combat logs or fight data.** Damage, skills, buffs and the fight history are kept only on your PC.
+- **Combat logs or fight data.** Damage, skills, buffs and the fight history are kept only on your PC. The meter has no upload to a ranking site. If one is added, it will be off until you turn it on, it will show you what it sends before the first time, and this page will list it first: such an upload would include the names and numbers of the other players in your fight.
 - **Share images.** The share button puts an image of the fight on your clipboard (or saves it in `Documents\Aion2DPSMeter\`); nothing is uploaded. Where you paste it is up to you, and "Hide other players' names" replaces their names with their class.
 - **Stats code.** "Copy stats code" in the Gear window puts one line of text on your clipboard: your own character's class, level, Combat Power, stats, skill levels, gear, the buffs of your last boss fight and your Accuracy record. No name, no server and no other player is in it. Nothing is sent: where you paste it is up to you.
 - **Copy for Abyss tools** (since 0.43.0). This button in the Gear window puts your own character on your clipboard in the Abyss format, for tools that read it. **Your character's name and server are in it**, with your class, level, Combat Power, gear score, stats, skills, genus, pets, titles, wings, skins and Pantheon. No other player is in it. Nothing is sent and the text is not kept on disk: where you paste it is up to you, and whoever gets it can see which character it is.
@@ -57,7 +58,7 @@ These buttons only build a link and hand it to your browser; the meter itself se
 
 | File or folder | What it holds |
 |---|---|
-| `history\` | The fight history (up to 300 fights or 512 MiB): every player's name, class, damage, skills and buffs in each saved fight. For your own character also your stats at the start and each change of them during the fight, your gear, and how many of your attacks were avoided |
+| `history\` | The fight history (up to 300 fights or 512 MiB): every player's name, server, class, damage, skills and buffs in each saved fight. Since 0.44.0 only fights in dungeons and other instances, and on training dummies, are saved (older fights in the open world stay in the folder, hidden, until room is needed), and each fight also holds what the game sent about each player: combat power, gear score, level, race, Abyss rank, the gear worn with its enchant levels, and the game's own id for the character (it stays the same after a rename), plus the dungeon run the fight was part of. For your own character also your stats at the start and each change of them during the fight, your gear, and how many of your attacks were avoided |
 | `party-store.json` | Your notes and black or white lists for players, with their names and servers. "Export" in Settings → Party writes them to a file in `Documents\Aion2DPSMeter\` that you choose to keep or share |
 | `people.json` | What your fights saw of other players: for each player in your fights, their name and server, the specialties of their skills as last seen, how many fights you shared and the last date |
 | `together.json` | Runs with other players: for each player you fought a boss beside, the date, boss, DPS, share and deaths of your last 20 fights together, and their skill shares in the latest long kill. Rebuilt from the fight history when deleted |
